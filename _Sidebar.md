@@ -13,5 +13,5 @@
      🏃 Week1
    </summary>
 
-  - Day01
+  - [[Day01|✏️ Scrum Journal Week1]]
  </details>
