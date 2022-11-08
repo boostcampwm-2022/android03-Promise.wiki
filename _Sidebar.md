@@ -8,10 +8,4 @@
  - [[코틀린 컨벤션|📑 코틀린 컨벤션]]
  - [[Git 컨벤션|💬 Git 컨벤션]]
 ## 📆 Daily Scrum
- <details>
-   <summary>
-     🏃 Week1
-   </summary>
-
-  - [[Day01|✏️ Scrum Journal Week1]]
- </details>
+ - [[🏃 Week1|✏️ 스크럼 기록 1주차]]
