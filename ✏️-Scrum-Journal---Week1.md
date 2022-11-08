@@ -39,7 +39,14 @@
     Day1
   </summary>
   
-  - 
+## 어제 한 일
+- GroundRule 작성
+- 컨벤션 작성
+- 프로젝트 명 정하기
+## 오늘 할 일
+- Feature List 작성 하기
+- Figma UI 구체화 하기
+
 </details>
 
 <details>
