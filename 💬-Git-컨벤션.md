@@ -54,7 +54,36 @@ feat: [작업 설명]
 </ul>
 
 <h3>Issue</h3>
-🛠️ <strong>추후 프로젝트 진행하면서 재의논해보기!!!</strong></p>
+
+```
+#### Label
+[ 해당 Issue와 관련된 라벨만 지정 ]
+
+#### 제목
+[ 작업 내용을 표현할 수 있도록 명시 ]
+ex. 약속 리스트 출력 기능 추가
+
+#### Description
+[ 추가적인 설명을 체크리스트로 작성 ]
+ex. - [ ] ListAdapter를 사용하여 리사이클러뷰 추가
+```
 
 <h3>Pull Request</h3>
-🛠️ <strong>추후 프로젝트 진행하면서 재의논해보기!!!</strong></p>
+
+```
+#### 제목
+[ issue 와 동일하게 작성 ]
+
+#### Issue
+[ PR과 관련된 Issue ]
+- 해결한 issue -> Resolve: #2 
+- 해결중인 issue -> Resolving: #13
+
+#### Changes
+[ PR 변경사항 설명 ]
+
+#### Screenshot (Optional)
+[ 변경된 내용과 관련된 스크린샷 ]
+
+<!-- 추가적인 작성 사항은 자율적으로 -->
+```
