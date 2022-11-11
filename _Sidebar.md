@@ -12,4 +12,4 @@
 ## 📆 Daily Scrum
  - [[🏃 Week1|✏️ 스크럼 기록 1주차]]
 ## 💡 Weekly Review
- - [[💭 Week1|💭 팀 회고 & 개인 회고 1주차]]
+ - [[💭 Week1|💭 1주차 회고]]
