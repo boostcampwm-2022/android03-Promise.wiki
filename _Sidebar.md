@@ -11,5 +11,6 @@
  - [[Git 컨벤션|💬 Git 컨벤션]]
 ## 📆 Daily Scrum
  - [[🏃 Week1|✏️ 스크럼 기록 1주차]]
+ - [[🏃 Week2|✏️ 스크럼 기록 2주차]]
 ## 💡 Weekly Review
  - [[💭 Week1|💭 1주차 회고]]
