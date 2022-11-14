@@ -100,6 +100,7 @@ xxxx 기능 추가
 
 내용:
 Resolved: #2
+
 ## Changes
 xxxx 기능을 추가했다.
 
