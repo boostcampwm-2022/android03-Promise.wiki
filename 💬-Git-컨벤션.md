@@ -103,4 +103,7 @@ Resolved: #2
 ## Changes
 xxxx 기능을 추가했다.
 
+## Screenshot
+[사진]
+
 ```
