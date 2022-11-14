@@ -82,7 +82,7 @@ ex. - [ ] ListAdapter를 사용하여 리사이클러뷰 추가
 
 #### Issue
 [ PR과 관련된 Issue ]
-- 해결한 issue -> Resolve: #2 
+- 해결한 issue -> Resolved: #2 
 - 해결중인 issue -> Resolving: #13
 
 #### Changes
