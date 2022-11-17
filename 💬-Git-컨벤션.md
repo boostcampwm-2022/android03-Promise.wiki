@@ -32,6 +32,7 @@ feat: 기능 구현
 | chore | • 그 외 간단한 추가
 | docs | • 프로젝트 문서 관련
 | design | • 레이아웃 UI 구현 관련(xml)
+| merge | • merge시 사용
 
 <br>
 
