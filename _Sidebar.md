@@ -16,5 +16,6 @@
  - [[🏃 Week2|✏️ 스크럼 기록 2주차]]
 ## 💡 Weekly Review
  - [[💭 Week1|💭 1주차 회고]]
+ - [[💭 Week2|💭 2주차 회고]]
 ## 🖼 발표 자료
  - [[🎞 Week2|https://docs.google.com/presentation/d/1crpjKajXlrhdFGJRTPs-A6Y6Fpd09jpieL2IGXkn3go/edit#slide=id.p]]
