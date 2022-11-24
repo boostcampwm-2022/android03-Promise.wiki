@@ -20,4 +20,4 @@
  - [[💭 Week2|💭 2주차 회고]]
 ## 🖼 발표 자료
  - [[🎞 Week2|https://docs.google.com/presentation/d/1crpjKajXlrhdFGJRTPs-A6Y6Fpd09jpieL2IGXkn3go/edit#slide=id.p]]
- - [[🎞 Week2|https://docs.google.com/presentation/d/1mPUSAvBXcqI9d_MlMBoU9Vw5yqA1pBcB7R77eucaAEg/edit#slide=id.g1912e283158_0_7]]
+ - [[🎞 Week3|https://docs.google.com/presentation/d/1mPUSAvBXcqI9d_MlMBoU9Vw5yqA1pBcB7R77eucaAEg/edit#slide=id.g1912e283158_0_7]]
