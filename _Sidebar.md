@@ -1,7 +1,7 @@
 ## 🌱 Project
  - [[Feature List|https://docs.google.com/spreadsheets/d/1-AF7IowOdl5Rs6dT8ytVspzsSsjEDsD9okm6pzs3T8s/edit#gid=0]]
  - [[디자인 명세서|https://www.figma.com/file/b8mFQVTGMzbXAUhPgVs90v/%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0%3A1]]
- - [[기술 선정|💻 기술 선정]]
+ - [[기술 공유|💻 기술 공유]]
 ## 📝 Dev Story
  - [[Naver Maps API 사용기|Naver Maps API 사용기]]
 ## 🤝 Ground Rule
