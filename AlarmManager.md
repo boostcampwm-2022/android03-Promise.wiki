@@ -54,9 +54,8 @@ if (intent.action.equals("android.intent.action.BOOT_COMPLETED")) {
 ```
 
 ## 결과
-
-<img src="https://user-images.githubusercontent.com/67852426/206596746-4ef123cb-a284-4232-ac01-c69874192d32.gif" width="30%"/>
-<img src="https://user-images.githubusercontent.com/67852426/206596592-d6211757-d62c-4074-860d-68ec012fc84a.gif" width="30%"/>
+<img src="https://user-images.githubusercontent.com/67852426/206596746-4ef123cb-a284-4232-ac01-c69874192d32.gif" width="25%"/>
+<img src="https://user-images.githubusercontent.com/67852426/206598261-3f8f4b1b-7710-463f-b2dc-196a88a5fe24.gif" width="25%"/>
 
 
 약속 시간 1시간전에 알림이 띄워지고, 부팅 후에도 유지되는 것을 확인할 수 있습니다.
