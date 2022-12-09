@@ -8,7 +8,7 @@
 
 **동작** **원리**
 
-<img src="https://user-images.githubusercontent.com/67852426/206597265-92b31913-ea94-438a-8691-ff74adb66a56.png" width="50%"/>
+<img src="https://user-images.githubusercontent.com/67852426/206597265-92b31913-ea94-438a-8691-ff74adb66a56.png" width="60%"/>
 
 1. 송신자가 HTTP Post Request 메시지를 요청한다.
 2. FCM Backend Server에서, 메시지의 이상 유무에 따라 적절한 응답을 한다.
@@ -17,7 +17,7 @@
 
 **HTTP 메시지의 구조**
 
-<img src="https://user-images.githubusercontent.com/67852426/206597205-3b3623fb-b2c1-4ad2-8176-2858dcbdfac2.png" width="50%"/>
+<img src="https://user-images.githubusercontent.com/67852426/206597205-3b3623fb-b2c1-4ad2-8176-2858dcbdfac2.png" width="60%"/>
 
 ## 구현방식
 
@@ -34,6 +34,6 @@
 FirebaseMessagingService를 상속받는 서비스를 만들어주었습니다. 오버라이드 함수 onMessageReceived()는 클라우드 서버에서 메시지를 전송하면 자동으로 호출되고, 이 함수에 알림을 띄우는 로직을 작성했습니다.
 
 ## 결과
-<img src="https://user-images.githubusercontent.com/67852426/206597637-58a5d232-e464-424a-a8ec-ed0e3e8ca8d2.gif" width="40%"/>
+<img src="https://user-images.githubusercontent.com/67852426/206597637-58a5d232-e464-424a-a8ec-ed0e3e8ca8d2.gif" width="60%"/>
 
 약속을 생성하면 약속에 초대된 멤버는 알림을 받을 수 있습니다.
