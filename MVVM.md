@@ -5,7 +5,7 @@ UI, 비즈니스 로직이 모두 Activity나 Fragement에 작성될 경우 코�
 관심사를 분리를 통해 코드의 가독성을 높이고, 유지보수를 쉽게 하여 개발의 효율을 높이고자 아키텍처 패턴을 적용했습니다.
 
 ## **MVVM 선택한** 이유
-<img src="https://user-images.githubusercontent.com/67852426/206598009-81faeb41-3c98-4d5d-a5c9-da3eda556639.png" width="40%"/>
+<img src="https://user-images.githubusercontent.com/67852426/206598009-81faeb41-3c98-4d5d-a5c9-da3eda556639.png" width="70%"/>
 
 - View, ViewModel, Model(Repository)을 분리해 뷰와 모델간의 의존성을 줄여줍니다.
 - View가 ViewModel의 Data를 관찰하고 있으므로 UI 업데이트가 간편합니다.
