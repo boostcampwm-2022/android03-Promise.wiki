@@ -1,5 +1,29 @@
 # 🖐 We Are Team Boosters
-### 팀원 소개
+## ⚡️ Team
 K012 | K020 | K025 | K028
 -- | -- | -- | --
 [🍔류대현](https://github.com/jerrytrap) | [😆박찬호](https://github.com/hoho-97) | [🍊양성현](https://github.com/dogeby) | [🥐유수미](https://github.com/Yoo-sumi)
+
+## 🌱 Project
+기획 단계에서 정했던 것들을 확인할 수 있어요
+ - [[Feature List|https://docs.google.com/spreadsheets/d/1-AF7IowOdl5Rs6dT8ytVspzsSsjEDsD9okm6pzs3T8s/edit#gid=0]]
+ - [[디자인 명세서|https://www.figma.com/file/b8mFQVTGMzbXAUhPgVs90v/%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0%3A1]]
+ - [[기술 공유|💻 기술 공유]]
+## 📝 Dev Story
+개발하면서 고민했던 것들이에요
+ - [[Naver Maps API 사용기|Naver Maps API 사용기]]
+ - [[AlarmManager|AlarmManager]]
+ - [[Firebase Cloud Messaging|Firebase Cloud Messaging]]
+ - [[MVVM|MVVM]]
+## 🤝 Ground Rule 
+저희 팀에서 정한 그라운드 룰이에요
+ - [[팀 그라운드 룰|🤝 팀 그라운드 룰]]
+ - [[작업 관리 규칙|🖊️ 작업 관리 규칙]]
+## 📑 Convention
+저희 팀에서 정한 컨벤션이에요
+ - [[네이밍 컨벤션|📄 네이밍 컨벤션]]
+ - [[코틀린 컨벤션|📑 코틀린 컨벤션]]
+ - [[Git 컨벤션|💬 Git 컨벤션]]
+## ⚙ Setting 
+패키지 구조에 대해 설명하고 있어요
+ - [[🛠️ 작업 환경|🛠️ 작업 환경]]
