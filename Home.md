@@ -5,7 +5,7 @@ K012 | K020 | K025 | K028
 [🍔류대현](https://github.com/jerrytrap) | [😆박찬호](https://github.com/hoho-97) | [🍊양성현](https://github.com/dogeby) | [🥐유수미](https://github.com/Yoo-sumi)
 
 ## 🌱 Project
-기획 단계에서 정했던 것들을 확인할 수 있어요
+기획 단계에서 정했던 것들이에요
 - [[Feature List|https://docs.google.com/spreadsheets/d/1-AF7IowOdl5Rs6dT8ytVspzsSsjEDsD9okm6pzs3T8s/edit#gid=0]]
 - [[디자인 명세서|https://www.figma.com/file/b8mFQVTGMzbXAUhPgVs90v/%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0%3A1]]
 - [[기술 공유|💻 기술 공유]]
