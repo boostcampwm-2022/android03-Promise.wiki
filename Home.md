@@ -15,6 +15,7 @@ K012 | K020 | K025 | K028
 - [[AlarmManager|AlarmManager]]
 - [[Firebase Cloud Messaging|Firebase Cloud Messaging]]
 - [[MVVM|MVVM]]
+- [[Location API 선택하기|Location API 선택하기]]
 ## 🤝 Ground Rule 
 저희 팀에서 정한 규칙이에요
 - [[팀 그라운드 룰|🤝 팀 그라운드 룰]]
