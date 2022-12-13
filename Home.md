@@ -17,6 +17,7 @@ K012 | K020 | K025 | K028
 - [[MVVM|MVVM]]
 - [[Location API 선택하기|Location API 선택하기]]
 - [[Activity와 Service 상호작용하기|Activity와 Service 상호작용하기]]
+- [[상세화면 ViewModel 리펙토링|상세화면 ViewModel 리펙토링]]
 ## 🤝 Ground Rule 
 저희 팀에서 정한 규칙이에요
 - [[팀 그라운드 룰|🤝 팀 그라운드 룰]]
