@@ -60,4 +60,4 @@ GPS 및 WI-FI 등 기기의 다양한 센서에서 제공하는 신호를 활용
 
 
 ## references
-https://developer.android.com/guide/topics/location/migration
+[Migrate to location and context APIs | Android Developers](https://developer.android.com/guide/topics/location/migration)
