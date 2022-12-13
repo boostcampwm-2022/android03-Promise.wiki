@@ -53,10 +53,12 @@ GPS 및 WI-FI 등 기기의 다양한 센서에서 제공하는 신호를 활용
 만약 특정  Location Provider를 사용할려면 **Framework Location API**가 유리하다.
 
 ### Android Developer Guide에서 말하는 Google Play Service의 Location And Context APIs(Fused Location Provider 포함) 사용할 것을 권장하는 이유
+```
 1. Google Play 서비스는 간단한 인터페이스와 더 깔끔한 API 노출 영역을 제공합니다.
 2. 원하는 서비스 품질을 지정할 수 있고, API가 기본 기술을 관리합니다.
 3. Google Play 서비스 API는 성능 및 배터리 사용에 최적화되어 있습니다.
 4. Google Play 서비스 API는 적극적으로 유지 관리됩니다. Google은 지속적으로 알고리즘을 개선하고 더 많은 기능을 추가하고 있습니다.
+```
 
 
 ## references
