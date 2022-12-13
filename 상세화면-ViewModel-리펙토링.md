@@ -8,7 +8,7 @@
 
 먼저 해당 코드들이 먼저 개선되어야 한다고 생각했고, 그래서 상세 화면의 뷰 모델을 개선해보기로 했다.
 
-# 1. 중복 제거하기
+## 1. 중복 제거하기
 
 ```kotlin
 val promise: SharedFlow<Promise> = _promiseInfo.mapNotNull { it }.shareIn(viewModelScope, SharingStarted.Eagerly, 1)
@@ -36,7 +36,7 @@ val promise: Flow<Promise> = _promise.filterNotNull()
 - nullable인 `promiseInfo`를 삭제했다. nullable이라서 `promiseInfo`를 사용하는 곳마다 null 체크를 하고 있기 때문이다.
 - MutableStateFlow인 `_promise` 을 `filterNotnull()`로 가져오는 것으로 수정했다. `mapNotNull()` 로 null을 제외하고 가져오는 것보다  `filterNotNull()`이 의미가 바르다고 생각했다. 또한 SharedFlow으로 사용할 필요가 없다고 생각해서 `shareIn`도 삭제했다.
 
-# 2. **AssistedInject를 통해 필요한 값을 넘겨주자**
+## 2. **AssistedInject를 통해 필요한 값을 넘겨주자**
 
 ```kotlin
 private val _promise = MutableStateFlow<Promise?>(null)
@@ -89,7 +89,7 @@ promiseId를 생성자로 받아올 수 있게 되었고
 
 `setPromise`함수를 사용할 필요 없게 되었다.
 
-# 3. 덩어리 코드 분리하기
+## 3. 덩어리 코드 분리하기
 
 ```kotlin
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -175,7 +175,7 @@ val memberUiModels: Flow<List<MemberUiModel>?> = userGeoLocations.map { userGeoL
 
 하나로 뭉쳐있던것을  `memebers`와 `userGeoLocations` 그리고 `memberUiModels`로 나누어진 덕분에 읽기 한결 쉬워졌고 수정, 사용, 테스트에 유용하게 되었다.
 
-# 4. 테스트 코드 작성하기
+## 4. 테스트 코드 작성하기
 
 기존에 제대로 수정되었는지 확인하기 위해서는 코드마다 Log를 달아주고, 안드로이드 에뮬레이터를 실행해서 직접 클릭해봐야 했다.
 
@@ -237,7 +237,7 @@ fun getPromise_Success() = runTest {
 
 완벽한 코드라는 게 없고 실수를 할 수 있으므로 작성한 로직이 의도된 대로 돌아가는지 확인하기 위한 테스트 코드 작성의 필요성이 느껴진다.
 
-# references
+## references
 
 [Dagger Hilt Assisted Inject- 런타임 주입하기](https://medium.com/@saqwzx88/dagger-hilt-assistedinject-%EB%9F%B0%ED%83%80%EC%9E%84-%EC%A3%BC%EC%9E%85%ED%95%98%EA%B8%B0-871c15d952bf)
 
