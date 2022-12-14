@@ -5,7 +5,7 @@
 ## 📝 Dev Story
  - [[Naver Maps API 사용기|Naver Maps API 사용기]]
  - [[AlarmManager|AlarmManager]]
- - [[Firebase Cloud Messaging|Firebase Cloud Messaging]]
+ - [[FCM 사용기|FCM 사용기]]
  - [[MVVM|MVVM]]
  - [[Location API 선택하기|Location API 선택하기]]
  - [[Activity와 Service 상호작용하기|Activity와 Service 상호작용하기]]
