@@ -176,7 +176,7 @@ val memberUiModels: Flow<List<MemberUiModel>?> = userGeoLocations.map { userGeoL
 하나로 뭉쳐있던것을  `memebers`와 `userGeoLocations` 그리고 `memberUiModels`로 나누어진 덕분에 읽기 한결 쉬워졌고 수정, 사용, 테스트에 유용하게 되었다.
 
 ## 4. 테스트 코드 작성하기
-
+[상세: Unit Test로 테스트 해보자 ](https://boostcamp-wm.notion.site/Unit-Test-289ec380ff9c4c10a78910f764c9ef57)<br>
 기존에 제대로 수정되었는지 확인하기 위해서는 코드마다 Log를 달아주고, 안드로이드 에뮬레이터를 실행해서 직접 클릭해봐야 했다.
 
 버그 fix, 기능추가, 리팩토링할 때마다 테스트가 필요하므로 테스트 코드를 작성해보았다.
