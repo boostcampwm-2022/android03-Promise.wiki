@@ -7,36 +7,28 @@
 차이를 확실하게 느끼고 싶어 먼저 WorkManager로 알람 기능을 구현해 보았습니다.
 
 ```kotlin
+private fun reserveNotification(duration: Long, promise: Promise) {
+				// WorkManager에 작업 등록
+        val data = workDataOf("promiseId" to promise.promiseId,
+            "promiseTitle" to promise.title,
+            "promiseDate" to promise.date)
+        val workManager = WorkManager.getInstance(this)
+        val workRequest = OneTimeWorkRequestBuilder<NotificationWorker>()
+            .setInitialDelay(duration, TimeUnit.MILLISECONDS)
+            .addTag(promise.promiseId)
+            .setInputData(data)
+            .build()
+        workManager.enqueue(workRequest)
+
+    }
+```
+```kotlin
 class NotificationWorker(val context: Context, params: WorkerParameters): Worker(context, params) {
 
     override fun doWork(): Result {
-				// 푸시 알림 띄우는 동작
-        val promiseId = inputData.getString("promiseId")
-        val promiseTitle = inputData.getString("promiseTitle")
-        val promiseDate = inputData.getString("promiseDate")
-
-        val notificationManager =
-            context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
-        notificationManager.createNotificationChannel(createChannel())
-        val builder = NotificationCompat.Builder(context, NotificationService.CHANNEL_ID)
-            .setSmallIcon(R.mipmap.ic_launcher)
-            .setContentTitle(promiseTitle)
-            .setContentText(String.format(context.getString(R.string.notification_request), promiseDate))
-            .setAutoCancel(true)
-            .setCategory(Notification.CATEGORY_MESSAGE)
-            .setPriority(NotificationCompat.PRIORITY_HIGH)
-        notificationManager.notify(System.currentTimeMillis().toInt(), builder.build())
+	// 푸시 알림 띄우는 동작
+        ...
         return Result.success()
-    }
-
-    private fun createChannel(): NotificationChannel {
-        return NotificationChannel(
-            NotificationService.CHANNEL_ID,
-            NotificationService.CHANNEL_NAME,
-            NotificationManager.IMPORTANCE_HIGH
-        ).apply {
-            description = NotificationService.CHANNEL_NAME
-        }
     }
 
 }
