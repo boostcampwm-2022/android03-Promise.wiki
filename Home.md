@@ -13,7 +13,7 @@ K012 | K020 | K025 | K028
 ### 개발하면서 고민했던 것들
 - [[Naver Maps API 사용기|Naver Maps API 사용기]]
 - [[AlarmManager|AlarmManager]]
-- [[FCM 사용기|FCM 사용기]]
+- [[Firebase Cloud Messaging|Firebase Cloud Messaging]]
 - [[MVVM|MVVM]]
 - [[Location API 선택하기|Location API 선택하기]]
 - [[Activity와 Service 상호작용하기|Activity와 Service 상호작용하기]]
