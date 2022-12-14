@@ -101,8 +101,8 @@ override fun onBindViewHolder(holder: ViewHolder, position: Int, payloads: List<
 
 ### 그런데 왜 payload는 List 타입이지?
 
-- 공식문서에는 “병합 목록” 이라는 용어를 사용하고 있다.
-- 같은 position의 holder에 여러 가지 종류의 payload로 업데이트 할 수 있기 때문이다. 이를테면, 한 항목에 대해 아이콘 변경, 텍스트 변경 등 여러 업데이트를 위해 List로 받는다고 할 수 있다.
+- 공식문서에는 “병합 목록” 이라는 용어를 사용하고 있는데 잘 이해되지는 않았고, 정보도 많지는 않았다.
+- 같은 position의 holder에 여러 가지 종류의 payload로 업데이트 할 수 있기 때문이라고 이해했다. 이를테면, 한 항목에 대해 아이콘 변경, 텍스트 변경 등 여러 업데이트를 위해 List로 받는다고 할 수 있다.
 - 그래서인지 List의 타입 파라미터도 Any로 받고 있다.
 
 ### 그래서 결론은?
