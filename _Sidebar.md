@@ -1,7 +1,6 @@
 ## 🌱 Project
  - [[Feature List|https://docs.google.com/spreadsheets/d/1-AF7IowOdl5Rs6dT8ytVspzsSsjEDsD9okm6pzs3T8s/edit#gid=0]]
  - [[디자인 명세서|https://www.figma.com/file/b8mFQVTGMzbXAUhPgVs90v/%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0%3A1]]
- - [[기술 공유|💻 기술 공유]]
 ## 📝 Dev Story
  - [[Naver Maps API 사용기|Naver Maps API 사용기]]
  - [[AlarmManager|AlarmManager]]
@@ -11,7 +10,8 @@
  - [[Activity와 Service 상호작용하기|Activity와 Service 상호작용하기]]
  - [[상세화면 ViewModel 리펙토링|상세화면 ViewModel 리펙토링]]
  - [[Database 선택하기|Database 선택하기]]
- - [[Flow 적용기|Flow 적용기]]
+ - [[Flow는 처음이지?|Flow 적용기]]
+ - [[Dialog 커스텀 해보기|Dialog 커스텀 해보기]]
  - [[Unit Test를 해보자|Unit Test를 해보자]]
  - [[RecyclerView가 왜 업데이트되지 않을까?|RecyclerView가 왜 업데이트되지 않을까?]]
 ## 🤝 Ground Rule
