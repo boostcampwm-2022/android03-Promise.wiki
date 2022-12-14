@@ -8,7 +8,7 @@
 
 ```kotlin
 private fun reserveNotification(duration: Long, promise: Promise) {
-				// WorkManager에 작업 등록
+	// WorkManager에 작업 등록
         val data = workDataOf("promiseId" to promise.promiseId,
             "promiseTitle" to promise.title,
             "promiseDate" to promise.date)
