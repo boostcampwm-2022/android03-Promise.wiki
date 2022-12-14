@@ -1,6 +1,49 @@
-## 사용한 이유
+## WorkerManager와 AlarmManager
 
-약속 시간이 다가오면 사용자가 위치 공유 스위치를 킬 수 있도록 유도하는 알림 메시지 기능을 기획하였습니다. 약속을 생성/수정한 시점이 아닌 사용자가 설정한 약속시간 1시간전에 알림을 띄우는 동작을 수행시켜야 했고, 지정된 시간에 이벤트를 발생시키는 AlarmManager를 사용했습니다.
+현재 시점이 아니라 약속 1시간 전이라는 특정 시간에 알림을 띄우는 동작을 수행하도록 하기 위해서는 백그라운드 작업을 해야 했습니다. 지연된 작업의 경우 WorkManager를 권장하고, 정시에 실행해야 하는 작업은 AlarmManager를 권장하는 공식문서의 내용이 있었습니다.
+
+이 글만 봤을 때는 WorkManager와 AlarmManager 둘 다 알람 기능을 구현할 수 있겠다는 생각이 들었고, 이 둘의 확실한 차이를 느끼지 못했습니다.
+
+차이를 확실하게 느끼고 싶어 먼저 WorkManager로 알람 기능을 구현해 보았습니다.
+
+```
+class NotificationWorker(val context: Context, params: WorkerParameters): Worker(context, params) {
+
+    override fun doWork(): Result {
+				// 푸시 알림 띄우는 동작
+        val promiseId = inputData.getString("promiseId")
+        val promiseTitle = inputData.getString("promiseTitle")
+        val promiseDate = inputData.getString("promiseDate")
+
+        val notificationManager =
+            context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+        notificationManager.createNotificationChannel(createChannel())
+        val builder = NotificationCompat.Builder(context, NotificationService.CHANNEL_ID)
+            .setSmallIcon(R.mipmap.ic_launcher)
+            .setContentTitle(promiseTitle)
+            .setContentText(String.format(context.getString(R.string.notification_request), promiseDate))
+            .setAutoCancel(true)
+            .setCategory(Notification.CATEGORY_MESSAGE)
+            .setPriority(NotificationCompat.PRIORITY_HIGH)
+        notificationManager.notify(System.currentTimeMillis().toInt(), builder.build())
+        return Result.success()
+    }
+
+    private fun createChannel(): NotificationChannel {
+        return NotificationChannel(
+            NotificationService.CHANNEL_ID,
+            NotificationService.CHANNEL_NAME,
+            NotificationManager.IMPORTANCE_HIGH
+        ).apply {
+            description = NotificationService.CHANNEL_NAME
+        }
+    }
+
+}
+```
+알람 기능이 잘 작동되는 것처럼 보였지만 앱을 완전히 종료한 상태에서는 WorkerManager가 정상적으로 작동하지 않는 문제가 있었습니다. 지정된 시간이 되어도 푸시알림은 띄워지지 않고, 다시 앱을 실행했을 때, 그제서야 WorkerManager가 동작해 푸시알림이 띄워졌습니다.
+
+지연 작업과 정시 작업의 의미를 정확하게 이해할 수 있었고, **AlarmManager를 선택해 알람기능을 구현하게 되었습니다.**
 
 ## 구현방식
 
