@@ -31,7 +31,7 @@ fun addMemberItems(user: User) {
 
         friends.value = friends.value?.map {
             if(it.userCode == user.userCode) {
-		//원본 객체 속성이 이미 변경되어 있었기 때문에, , 업데이트 되지 않음!
+		//원본 객체 속성이 이미 변경되어 있었기 때문에, 업데이트 되지 않음!
                 it.isSelected = true
             }
             it
