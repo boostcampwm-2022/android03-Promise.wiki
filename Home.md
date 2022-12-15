@@ -4,12 +4,13 @@ K012 | K020 | K025 | K028
 -- | -- | -- | --
 [🍔류대현](https://github.com/jerrytrap) | [😆박찬호](https://github.com/hoho-97) | [🍊양성현](https://github.com/dogeby) | [🥐유수미](https://github.com/Yoo-sumi)
 
-## 🌱 Project
-### 기획 단계에서 정했던 것들
-- [[Feature List|https://docs.google.com/spreadsheets/d/1-AF7IowOdl5Rs6dT8ytVspzsSsjEDsD9okm6pzs3T8s/edit#gid=0]]
-- [[디자인 명세서|https://www.figma.com/file/b8mFQVTGMzbXAUhPgVs90v/%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0%3A1]]
-## 📝 Dev Story
-### 개발하면서 고민했던 것들
+## 🔥 목표
+- PR을 올리면서 코드 리뷰를 적극적으로 해보자
+- 단위 테스트를 꼭 작성해보자
+- 실제로 출시한다고 생각하고 디테일한 부분(다크모드, 로딩화면 등)까지 신경쓰자
+
+## 📝 개발 일지
+#### Trouble Shooting 했던 경험들을 다루고 있습니다.
 - [[Naver Maps API 사용기|Naver Maps API 사용기]]
 - [[AlarmManager|AlarmManager]]
 - [[FCM 사용기|FCM 사용기]]
@@ -19,25 +20,14 @@ K012 | K020 | K025 | K028
 - [[상세화면 ViewModel 리펙토링|상세화면 ViewModel 리펙토링]]
 - [[Database 선택하기|Database 선택하기]]
 - [[Unit Test를 해보자|Unit Test를 해보자]]
-- [[RecyclerView가 왜 업데이트되지 않을까?|RecyclerView가 왜 업데이트되지 않을까?]]
+- [[RecyclerView가 왜 업데이트되지 않을까?|RecyclerView가 왜 업데이트되지 않을까?]]  
 
-## 🤝 Ground Rule 
-### 팀에서 정한 규칙
-- [[팀 그라운드 룰|🤝 팀 그라운드 룰]]
-- [[작업 관리 규칙|🖊️ 작업 관리 규칙]]
-## 📑 Convention
-### 팀에서 정한 컨벤션
-- [[네이밍 컨벤션|📄 네이밍 컨벤션]]
-- [[코틀린 컨벤션|📑 코틀린 컨벤션]]
-- [[Git 컨벤션|💬 Git 컨벤션]]
-## ⚙ Setting 
-### 개발 환경 및 패키지 구조
-- [[작업 환경|🛠️ 작업 환경]]
-## 📆 Daily Scrum
-### 6주간의 스크럼 기록 
-- [[Week1|✏️ 스크럼 기록 1주차]]   
-- [[Week2|✏️ 스크럼 기록 2주차]]   
-- [[Week3|✏️ 스크럼 기록 3주차]]   
-- [[Week4|✏️ 스크럼 기록 4주차]]   
-- [[Week5|✏️ 스크럼 기록 5주차]]   
-- [[Week6|✏️ 스크럼 기록 6주차]]   
+## 🎯 기술 스택 선정
+#### 사용할 기술을 선택하면서 고민했던 내용들입니다.
+- [MVVM](https://github.com/boostcampwm-2022/android03-Promise/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D#MVVM)
+- [Naver Maps API](https://github.com/boostcampwm-2022/android03-Promise/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D#Naver-Maps-API)
+- [Cloud FireStore](https://github.com/boostcampwm-2022/android03-Promise/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D#Cloud-FireStore)
+- [Hilt](https://github.com/boostcampwm-2022/android03-Promise/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D#Hilt)
+- [Room](https://github.com/boostcampwm-2022/android03-Promise/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D#Room)
+- [AlarmManager](https://github.com/boostcampwm-2022/android03-Promise/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D#AlarmManager)
+- [Preferences DataStore](https://github.com/boostcampwm-2022/android03-Promise/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D#Preferences-DataStore)
