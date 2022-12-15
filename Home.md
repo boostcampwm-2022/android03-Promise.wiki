@@ -21,7 +21,7 @@ K012 | K020 | K025 | K028
 - [[Database 선택하기|Database 선택하기]]
 - [[Unit Test를 해보자|Unit Test를 해보자]]
 - [[RecyclerView가 왜 업데이트되지 않을까?|RecyclerView가 왜 업데이트되지 않을까?]]  
-
+- [[위치 공유를 언제 시작하고 종료할 수 있도록 할까?|위치 공유를 언제 시작하고 종료할 수 있도록 할까?]]
 ## 🎯 기술 스택 선정
 #### 사용할 기술을 선택하면서 고민했던 내용들입니다.
 - [MVVM](https://github.com/boostcampwm-2022/android03-Promise/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D#MVVM-패턴)
