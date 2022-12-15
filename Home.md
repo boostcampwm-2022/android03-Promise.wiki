@@ -10,7 +10,7 @@ K012 | K020 | K025 | K028
 - 실제로 출시한다고 생각하고 디테일한 부분(다크모드, 로딩화면 등)까지 신경쓰자
 
 ## 📝 개발 일지
-#### Trouble Shooting 했던 경험들을 다루고 있습니다.
+#### 개발하면서 겪었던 여러 가지 경험들입니다.
 - [[Naver Maps API 사용기|Naver Maps API 사용기]]
 - [[AlarmManager|AlarmManager]]
 - [[FCM 사용기|FCM 사용기]]
