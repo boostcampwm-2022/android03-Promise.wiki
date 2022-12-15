@@ -24,7 +24,7 @@ K012 | K020 | K025 | K028
 
 ## 🎯 기술 스택 선정
 #### 사용할 기술을 선택하면서 고민했던 내용들입니다.
-- [MVVM](https://github.com/boostcampwm-2022/android03-Promise/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D#MVVM)
+- [MVVM](https://github.com/boostcampwm-2022/android03-Promise/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D#MVVM-패턴)
 - [Naver Maps API](https://github.com/boostcampwm-2022/android03-Promise/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D#Naver-Maps-API)
 - [Cloud FireStore](https://github.com/boostcampwm-2022/android03-Promise/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D#Cloud-FireStore)
 - [Hilt](https://github.com/boostcampwm-2022/android03-Promise/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D#Hilt)
