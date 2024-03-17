@@ -112,4 +112,4 @@ override fun onBindViewHolder(holder: ViewHolder, position: Int, payloads: List<
 - 위에서 설명한 문제에 payload를 사용해서, 새 객체로 바꿔주는 것이 아니라 항목의 텍스트 색상만 바꿀 수도 있지 않을까 하는 생각이 들었다.
 
 ### 학습하고 발표했던 자료
-[노션 링크](https://www.notion.so/11-25-0ba109ea1d9c4428847fe6e8b005a31f?pvs=4)
+[노션 링크](https://teal-mouth-6a3.notion.site/11-25-0ba109ea1d9c4428847fe6e8b005a31f?pvs=4)
