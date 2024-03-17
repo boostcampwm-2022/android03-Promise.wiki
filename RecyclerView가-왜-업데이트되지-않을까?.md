@@ -110,3 +110,6 @@ override fun onBindViewHolder(holder: ViewHolder, position: Int, payloads: List<
 - DiffUtil의 ItemCallback을 이용해 객체를 비교하고 바뀌었다면 getChangePayload함수가 실행된다.
 - getChangePayload 함수는 따로 override해서 구현하지 않는다면 null을 반환한다. 필자는 따로 구현해주지 않았기 때문에 바뀐 객체로 새로 업데이트가 될 것이다.
 - 위에서 설명한 문제에 payload를 사용해서, 새 객체로 바꿔주는 것이 아니라 항목의 텍스트 색상만 바꿀 수도 있지 않을까 하는 생각이 들었다.
+
+### 학습하고 발표했던 자료
+[노션 링크](https://www.notion.so/11-25-0ba109ea1d9c4428847fe6e8b005a31f?pvs=4)
