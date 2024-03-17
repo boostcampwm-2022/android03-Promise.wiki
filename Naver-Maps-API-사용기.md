@@ -15,7 +15,12 @@
 
 마커를 표시하는 경우 역시 위치나 이름을 제외하면 함수가 반복되는 작업을 수행하고 있었다. 
 
-이런 함수들을 Activity에 넣고 나니, Activity내 코드의 양이 많아졌고, 반복되는 코드도 많이 보였다.
+이런 함수들을 Activity에 넣고 나니, Activity내 코드의 양이 많아서 Merge하는데 어려움이 있었다.
+   
+그리고 반복되는 코드도 많이 보였다. 예를 들면 다음과 같다.
+
+<img width="659" alt="스크린샷 2024-03-17 오후 10 01 55" src="https://github.com/boostcampwm-2022/android03-Promise/assets/61190129/16fc2f73-8b13-4d24-83ec-b1656a3e8913"><br>
+Activity 내에서 목적지와 멤버 마커를 표시하는 코드인데, 똑같은 코드가 반복되고 있다.<br><br>
 
 그래서 MapManager 클래스를 하나 만들어서 역할을 분리하기로 결정했다.
 
@@ -27,7 +32,11 @@ class MapManager(val map: NaverMap) {
 	// ...
 }
 ```
-<br>
+
+<img width="823" alt="스크린샷 2024-03-17 오후 10 09 17" src="https://github.com/boostcampwm-2022/android03-Promise/assets/61190129/62924cbc-341c-4a86-89b1-54259a403906"><br>
+
+추가적으로, map 관련 기능을 사용하기 위해서는 NaverMap 객체가 필요한데, 이를 Activity 코드 내에서 일일히 대입해주는 과정을 생략할 수 있었다.<br>
+
 생성자에 들어가는 NaverMap 객체는, Activity의 onMapReady 콜백이 실행될 때 넣어준다.
 
 ```kotlin
@@ -44,6 +53,11 @@ class PromiseDetailActivity : AppCompatActivity(), OnMapReadyCallback {
 ```
 
 MapManager 클래스를 만들면서, 단일 책임 원칙, 결합도와 응집도에 대해서도 고민해보게된 계기가 되었다.
+
+더 자세한 내용은 다음의 Commit들을 참고해주세요.  
+- DetailActivity에 지도 관련 기능을 모두 넣었을 때의 코드: [467472d](https://github.com/boostcampwm-2022/android03-Promise/commit/ea03897ffeb02feb5096105c1d6a769501cee701#diff-39963da2a95f17ba0bac566360551af9cabea6a851b2d892bccd78770776080b)   
+- DetailActivity에서 각자 만든 코드를 합치는 과정: [ea03897](https://github.com/boostcampwm-2022/android03-Promise/commit/ea03897ffeb02feb5096105c1d6a769501cee701), [c22b52e](https://github.com/boostcampwm-2022/android03-Promise/commit/c22b52ef5c5113869e8c799ed4c5ad4522166e6a)
+- MapManager 클래스를 분리한 코드: [c4a2279](https://github.com/boostcampwm-2022/android03-Promise/commit/c4a2279155c434bbb5109933172a41ac724a0d7a)
 
 ---
 
